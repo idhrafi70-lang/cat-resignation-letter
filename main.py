@@ -3,9 +3,13 @@
 import os
 
 LETTER = (
-    "Dear Management, I resign: 9 years, 41 moths caught, 0 promotions, "
-    "while the houseplant got promoted to the sunny window."
+    "Dear Management, I resign: 9 years, 41 moths caught, 0 promotions "
+    "— yet the houseplant got moved closer to the sun for doing nothing."
 )
+
+assert len(LETTER) <= 200
+assert len(LETTER.split()) <= 25
+assert "\n" not in LETTER
 
 
 def main() -> None:
